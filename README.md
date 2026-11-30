@@ -2,6 +2,10 @@
 
 Petite application HTML en français pour mettre en page des réponses fictives comme des exemples de copies et télécharger plusieurs variations PDF dans un fichier ZIP.
 
+## Essayer l’application
+
+La page est publiée sur [GitHub Pages](https://toyboy6.github.io/generateur-de-copie/).
+
 > **Important :** chaque PDF comporte un filigrane visible « EXEMPLE SYNTHÉTIQUE — FICTIONNEL ». Les fichiers sont des documents de démonstration, pas des copies authentiques d’élèves.
 
 ## Utilisation
